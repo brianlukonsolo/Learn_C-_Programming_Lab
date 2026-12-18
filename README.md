@@ -1,3 +1,9 @@
+<p align="center"><img src="docs/site/logo.svg" width="90" alt="C / C++ Academy project mark"></p>
+
+<p align="center">🌐 <strong><a href="https://brianlukonsolo.github.io/Learn_C-_Programming_Lab/">Open the live project page →</a></strong></p>
+
+<p align="center"><img src="docs/site/preview.gif" width="800" alt="Recorded browser companion preview for C / C++ Academy; no backend execution is implied"></p>
+
 <div align="center">
 
 # 🚀 C/C++ Academy — Learn Systems Programming ⚙️
@@ -181,3 +187,7 @@ Learn_C++_Programming_Lab/
 *Built with care — clear language, smooth motion, and real, runnable C/C++.*
 
 </div>
+
+## 🌐 GitHub Pages
+
+The [live project page](https://brianlukonsolo.github.io/Learn_C-_Programming_Lab/) publishes from **`main` → `/docs`**. Its browser companion is static; use the original application instructions for backend, model, database or compiler execution. Edit `docs/index.html` and `docs/site/` to update the site. The project logo and GIF above preview the browser page.
